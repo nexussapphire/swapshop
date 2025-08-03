@@ -1,15 +1,11 @@
 # Swapshop
 
----
-
 Swapshop is a basic python script that helps you swap files in a circular fashion. I threw it together to help me fix the mess I made ripping my shows from DVDs for my movie server.
 
 > [!WARNING]
 > This is a small script and might only be updated when I use it. Please feel free to fork it if you find the code as a useful base for your own projects.(Not that it's all that complicated.)
 
 ## Using the program
-
----
 
 ### Launching the program
 
@@ -20,10 +16,12 @@ In terminal you can launch the program like any other script or executable in th
 ```sh
 $ ./swapshop.py -d ~/Remote/Shows/Supernatural/Season\ 10
 
-# If running via python command is preferred or python is located outside of or named differently from /usr/bin/python
+# If running via python command is preferred or python is located 
+# outside of or named differently from /usr/bin/python
 
 $ python swapshop.py -d ~/Remote/Shows/Supernatural/Season\ 10/
 ```
+[Arguments for changing launch behavior.](#arguments)
 
 ### File selection screen ass
 
@@ -45,8 +43,6 @@ If there are multiple pages, there will be options at the top right for going to
 This list is generated with the same list used dictate how files are moved and in what order. If any of the logic changes for processing file order, this page should change too.
 
 ## Arguments
-
----
 
 | Arguments | Description |
 |-----------|-------------|
